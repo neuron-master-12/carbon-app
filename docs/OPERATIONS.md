@@ -2,8 +2,8 @@
 
 ## 1. `.env.local` の整理
 
-- **`SUPABASE_ACCESS_TOKEN`** … キー取得スクリプト用。**不要になったら削除**（リポジトリにコミットしない）。
-- トークンをどこかに貼った場合は [Account → Access Tokens](https://supabase.com/dashboard/account/tokens) から**失効**を検討。
+- **`SUPABASE_ACCESS_TOKEN`** … キー取　得スクリプト用。**不要になったら削除**（リポジトリにコミットしない）。
+- トークンをどこかに貼った場合は [Account → Access Tokens](https://supabase.com/dashboard/account/tokens) から**失効**　　　
 
 ## 2. Git と GitHub
 

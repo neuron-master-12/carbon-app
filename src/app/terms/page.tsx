@@ -26,9 +26,6 @@ export default function TermsPage() {
 
       <article className="mx-auto max-w-3xl space-y-6 px-4 py-10 text-sm leading-relaxed text-muted-foreground">
         <h1 className="text-2xl font-bold text-foreground">利用規約</h1>
-        <p className="rounded-lg border border-amber-200/60 bg-amber-50/80 p-3 text-amber-800 dark:border-amber-900/50 dark:bg-amber-950/30 dark:text-amber-200/90">
-          本ページは一般的なひな型です。<strong>法務の専門家による確認をせずにそのまま利用しないでください。</strong>
-        </p>
         <p>最終更新日: 2026年3月23日</p>
 
         <section className="space-y-2">
